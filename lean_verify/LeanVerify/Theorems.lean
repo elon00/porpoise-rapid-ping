@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms porpoise_rapid_ping_reentrancy_blocked
+#print axioms porpoise_rapid_ping_underpaid_rejected
+#print axioms porpoise_rapid_ping_zero_owner_rejected
+#print axioms porpoise_rapid_ping_mint_preserves_cap
+#print axioms porpoise_rapid_ping_mint_conserves_supply_diff
+end LeanVerify
